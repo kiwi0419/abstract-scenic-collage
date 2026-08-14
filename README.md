@@ -1,6 +1,8 @@
 # Abstract Scenic Collage
 
-Transform real landscape photography into refined abstract scenic collage artwork.
+Transform real landscape photography into refined abstract scenic collage artwork with strong visual simplification, deliberate recomposition, and a warm editorial presentation.
+
+`abstract-scenic-collage` is a reusable Codex Skill for turning uploaded scenery into an independent abstract artwork. It identifies the essential landscape structure, removes incidental photographic clutter, rebuilds the scene as large geometric and organic color masses, and places the result on a warm off-white background with clear negative space. The goal is a composed scenic collage, not a photo with a filter or paper texture layered on top.
 
 This Codex Skill extracts the main scenic structure from a real photo, simplifies it into geometric and organic color masses, and recomposes the scene as a modern collage artwork on a warm off-white background.
 
@@ -45,7 +47,7 @@ It works best for landscapes, villages, coastlines, mountains, rivers, parks, ga
 
 This repository is a standalone Codex Skill. Install it by placing the `abstract-scenic-collage` folder in a Codex-readable Skills directory, or install it from GitHub using Codex's Skill installation flow.
 
-Repository URL placeholder:
+Repository:
 
 ```text
 https://github.com/kiwi0419/abstract-scenic-collage
